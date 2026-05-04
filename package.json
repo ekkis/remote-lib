@@ -1,0 +1,38 @@
+{
+  "name": "remote-lib-proxy",
+  "version": "1.0.0",
+  "description": "Turn any Node.js library into a remote API service. Deploy on Vercel/Cloudflare/Node and call methods from anywhere via a local proxy object.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "example": "node examples/client-demo.js",
+    "deploy": "vercel --prod examples/country-list-server"
+  },
+  "keywords": [
+    "rpc",
+    "proxy",
+    "api-gateway",
+    "vercel",
+    "serverless",
+    "remote-procedure-call",
+    "microservices"
+  ],
+  "author": "ekkis",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ekkis/remote-lib-proxy.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0",
+    "chai": "^4.3.7"
+  }
+}

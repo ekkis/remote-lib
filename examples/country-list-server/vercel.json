@@ -1,0 +1,13 @@
+{
+  "build": {
+    "env": {
+      "NODE_ENV": "production"
+    }
+  },
+  "routes": [
+    { "src": "/invoke", "dest": "/api/index.js" },
+    { "src": "/metadata", "dest": "/api/index.js" },
+    { "src": "/health", "dest": "/api/index.js" },
+    { "handle": "filesystem" }
+  ]
+}

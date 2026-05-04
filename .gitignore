@@ -1,0 +1,15 @@
+node_modules
+dist
+build
+.cache
+.env
+*.log
+.DS_Store
+coverage
+.nyc_output
+.vscode
+.idea
+*.tgz
+*.swp
+*.swo
+*.pid
